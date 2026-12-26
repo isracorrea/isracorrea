@@ -40,3 +40,13 @@
     <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/isracorrea/Isracorrea/output/github-contribution-grid-snake.svg">
   </picture>
 </div>
+
+<br>
+
+---
+```text
+                           ┌──                                      ──┐
+                           │   "Not all those who wander are lost."   │
+                           │                       - J.R.R. Tolkien   │
+                           └──                                      ──┘
+```
