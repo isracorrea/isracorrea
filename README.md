@@ -33,8 +33,6 @@
 
 ---
 
-<h3 align="center">🐍 Gráfico de Contribuições</h3>
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isracorrea/Isracorrea/output/github-contribution-grid-snake-dark.svg">
