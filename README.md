@@ -44,9 +44,10 @@
 <br>
 
 ---
+
 ```text
-                           ┌──                                      ──┐
-                           │   "Not all those who wander are lost."   │
-                           │                       - J.R.R. Tolkien   │
-                           └──                                      ──┘
+                                  ┌──                                      ──┐
+                                  │   "Not all those who wander are lost."   │
+                                  │                       - J.R.R. Tolkien   │
+                                  └──                                      ──┘
 ```
